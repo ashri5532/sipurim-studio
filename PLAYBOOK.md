@@ -23,6 +23,14 @@ Channel: TikTok **@sipurim.shel.achim** ("סיפורים של אחים 🔑"), Y
   - Explainer "כל ישראל לבנק" (102s) did 16.5K with the most shares (42) — not weak after all; one per week is fine.
   - Views dropped after 11-17 (host האח + realistic topics) and nothing was posted 11-19→11-21. A gap of days hurts more than an average video — post daily.
   - YouTube: 3 shorts, 1.0–1.4K each, 7 subs. Too small to conclude anything.
+- **Weekly analyst 2026-11-29 (TikTok 11 videos 11-15→11-27, YouTube 7 shorts):**
+  - Reach collapsed, not engagement: 11-15/16 videos 9–48K (avg ~26K); everything since 11-22 is 1.2–4.1K. Comments per view are now HIGHER (memory-sale 67 on 1.6K, saba 50 on 2.5K) — the 1/2 vote works, distribution doesn't.
+  - Biggest separator top vs bottom = shares + saves: top 5 had 32–48 shares and 90–180 saves; every video since 11-17 has 0–6 shares and 4–26 saves. Premises people send to a friend ("money above head", "own voice calls", "bank run") win; long sad/family stories don't get shared.
+  - Manual phone upload (odds, 11-27, no AI label) = 1.2K, same as API posts → API/AI label is NOT proven as the cause (n=1). Host האח not in memory-sale/odds/pt3, so not the cause either.
+  - Collapse starts right after money ep2 was removed from TikTok (~11-21) → possible account-level reach limit. Ashri must check TikTok Studio → Account status/violations before we blame content.
+  - Length crept to 74–75s on the last 3; top videos were 60–70s. Cap scripts at ≤65s (~600 chars).
+  - Posting: only 4 posts 11-22→11-29 while 4 finished videos wait for approval (wakeup, shelter-end, future-msg, tears). Daily posting is the rule; gaps hurt.
+  - YouTube: 7 shorts, 530–1.5K each, 15 subs (was 7). Flat, too small to conclude.
 
 ## Variety — Ashri wants NEW things, not the same video every day
 Rotate formats; never the same format two days in a row (check state/log.md). Keep the 1/2 vote ending in all of them.
