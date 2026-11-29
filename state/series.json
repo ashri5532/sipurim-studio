@@ -169,6 +169,19 @@
     "2": "מקשיב לבן שלך ומדבר איתה"
    },
    "length_s": 65.7
+  },
+  {
+   "slug": "tears",
+   "title": "בעולם הזה כל דמעה שווה 10 ₪",
+   "format": "בעולם הזה (1)",
+   "theme": "price-rise wave + Hanukkah next week; 'tears turn to pearls' outlier",
+   "posted": null,
+   "status": "built 2026-11-29, awaiting Ashri approval",
+   "vote": {
+    "1": "אומר לה להפסיק, גם בלי כסף",
+    "2": "שותק ומהיום בוכה במקומה"
+   },
+   "length_s": 70.6
   }
  ]
 }
