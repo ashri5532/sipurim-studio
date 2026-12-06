@@ -31,6 +31,7 @@ Channel: TikTok **@sipurim.shel.achim** ("סיפורים של אחים 🔑"), Y
   - Length crept to 74–75s on the last 3; top videos were 60–70s. Cap scripts at ≤65s (~600 chars).
   - Posting: only 4 posts 11-22→11-29 while 4 finished videos wait for approval (wakeup, shelter-end, future-msg, tears). Daily posting is the rule; gaps hurt.
   - YouTube: 7 shorts, 530–1.5K each, 15 subs (was 7). Flat, too small to conclude.
+- **Weekly analyst 2026-12-06:** NO data — @sipurim.shel.achim no longer exists publicly; the account is now @tagyarok "התג הירוק" (973 followers, 2 public videos, story videos hidden). Last real story data = 11-29 entry above. Nothing new learned; the rules above stand if the story channel ever restarts.
 
 ## Variety — Ashri wants NEW things, not the same video every day
 Rotate formats; never the same format two days in a row (check state/log.md). Keep the 1/2 vote ending in all of them.
