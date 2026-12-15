@@ -34,6 +34,9 @@ Channel: TikTok **@sipurim.shel.achim** ("סיפורים של אחים 🔑"), Y
 - **Weekly analyst 2026-12-06:** NO data — @sipurim.shel.achim no longer exists publicly; the account is now @tagyarok "התג הירוק" (973 followers, 2 public videos, story videos hidden). Last real story data = 11-29 entry above. Nothing new learned; the rules above stand if the story channel ever restarts.
 - **Weekly analyst 2026-12-13:** NO data again (2nd week) — TikTok @sipurim.shel.achim still not found; YouTube @sipurimshelachim is now "התג הירוק 🟢" (2 meat shorts, 2.1K + 2 views). Rules above unchanged.
 
+- **2026-12-15: channel restarted.** TikTok account (handle @tagyarok until the 2027-01-02 rename) is "סיפורים של אחים" again; the 12-06/12-13 "no data" notes are obsolete. Green Tag is a separate account (@hatag.hayarok), never post stories there. Outlier scan 12-15: animated "what if / would you…" dilemmas with money or crush hooks are the global breakouts (parking-spot offer 2.7M, 55x median); Hebrew story niche is empty.
+- **Hook rule (photo-tomorrow 12-14):** never open on black; frame 1 = the hook text + action.
+
 ## Variety — Ashri wants NEW things, not the same video every day
 Rotate formats; never the same format two days in a row (check state/log.md). Keep the 1/2 vote ending in all of them.
 1. **"בעולם הזה…"** — one weird rule changes society (everyone gets their lifetime money at 18, lies show on your forehead, you can see how many days someone has left…).
