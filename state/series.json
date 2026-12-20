@@ -87,6 +87,52 @@
      "length_s": 74.6
     }
    ]
+  },
+  {
+   "slug": "photo-tomorrow",
+   "title": "בגוגל מפות מצאתי תמונה שלי שצולמה מחר",
+   "episode": 1,
+   "next": "episode 2 opens with '67% מכם בחרתם: לא נכנס לרכב'",
+   "episodes": [
+    {
+     "episode": 1,
+     "posted": "2026-12-14T17:18+02:00",
+     "tiktok": "https://www.tiktok.com/@tagyarok/video/7719179319003712769",
+     "vote": {
+      "1": "נכנס לרכב",
+      "2": "לא נכנס"
+     },
+     "result": {
+      "1": 9,
+      "2": 18,
+      "pct_2": 67,
+      "counted": "2026-12-20 weekly analyst"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "parking",
+   "title": "מצאת חנייה בתל אביב… מיליון ₪ לוותר עליה",
+   "episode": 1,
+   "next": "episode 2 opens with '58% מכם בחרתם: לוקח את המיליון'",
+   "episodes": [
+    {
+     "episode": 1,
+     "posted": "2026-12-15T13:32+02:00",
+     "tiktok": "https://www.tiktok.com/@tagyarok/video/7719492329060486452",
+     "vote": {
+      "1": "לוקח את המיליון",
+      "2": "נשאר ופותח את המנעול"
+     },
+     "result": {
+      "1": 7,
+      "2": 5,
+      "pct_1": 58,
+      "counted": "2026-12-20 weekly analyst"
+     }
+    }
+   ]
   }
  ],
  "promised": [

@@ -36,6 +36,14 @@ Channel: TikTok **@sipurim.shel.achim** ("סיפורים של אחים 🔑"), Y
 
 - **2026-12-15: channel restarted.** TikTok account (handle @tagyarok until the 2027-01-02 rename) is "סיפורים של אחים" again; the 12-06/12-13 "no data" notes are obsolete. Green Tag is a separate account (@hatag.hayarok), never post stories there. Outlier scan 12-15: animated "what if / would you…" dilemmas with money or crush hooks are the global breakouts (parking-spot offer 2.7M, 55x median); Hebrew story niche is empty.
 - **Hook rule (photo-tomorrow 12-14):** never open on black; frame 1 = the hook text + action.
+- **Weekly analyst 2026-12-20 (TikTok @tagyarok, 3 videos 12-14→12-15; YouTube has NO story shorts):**
+  - n=3 — too small to conclude anything about content. photo-tomorrow (POV thriller, 60s, 17:18) 1.4K/27c; parking (money dilemma, 54s, 13:32) 577/13c; button (grandpa "בעיר שלנו", 59s, 23:15) 489/7c. Zero shares on all three.
+  - Reach is still ~1/20 of the Nov 15–16 peak (9–48K). The 1/2 vote still pulls comments (1.4–2.3% of views); the problem is distribution and shares.
+  - Biggest controllable problem: NOTHING posted 12-16→12-20 (5 days). Daily posting first, everything else second.
+  - Don't post at 23:15 (button = weakest). Post 17:00–20:00 IST.
+  - Every video still has 0 shares → the "תייגו את מי ש…" beat isn't working as a caption line; put it on screen as its own beat with a concrete person ("תייגו את החבר שהיה לוקח את המיליון").
+  - Owed part 2s: photo-tomorrow (67% לא נכנס, 18 vs 9) and parking (58% לוקח את המיליון, 7 vs 5). Per the 2-episode rule only make them as a cheap test — neither ep1 beat 20K.
+  - YouTube: vidIQ-connected channel is still "התג הירוק" (@tagyarok, 16 subs) — stories are not going to YouTube at all.
 
 ## Variety — Ashri wants NEW things, not the same video every day
 Rotate formats; never the same format two days in a row (check state/log.md). Keep the 1/2 vote ending in all of them.
