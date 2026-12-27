@@ -45,6 +45,15 @@ Channel: TikTok **@sipurim.shel.achim** ("סיפורים של אחים 🔑"), Y
   - Owed part 2s: photo-tomorrow (67% לא נכנס, 18 vs 9) and parking (58% לוקח את המיליון, 7 vs 5). Per the 2-episode rule only make them as a cheap test — neither ep1 beat 20K.
   - YouTube: vidIQ-connected channel is still "התג הירוק" (@tagyarok, 16 subs) — stories are not going to YouTube at all.
 
+- **Weekly analyst 2026-12-27 (TikTok @tagyarok, 11 videos 12-14→12-26; YouTube has no story shorts):**
+  - Flat: every video 491–1.7K views. Top: found-key (בעיר שלנו, apartment with sea view, 45s) 1.7K/78c; photo-tomorrow (POV thriller, 61s) 1.6K/29c; bank-swap (בעיר שלנו, 3M from grandma, 42s) 1.1K/29c. Bottom: bag-note 491, shelter finale 505/2c, dads-phone (realistic death) 575. Spread is ~3x = noise; no reliable content winner.
+  - Daily posting is back (8 posts 12-20→12-26) but reach did NOT recover → gaps were not the main cause; distribution is stuck at ~600–1.7K.
+  - Shortening to 41–47s did not raise views (avg ~860 vs ~850 for 55–61s). Length is not the lever; 45–60s both fine.
+  - 0 shares on all 11 videos. The 12-20 rule (on-screen "תייגו את…" beat) was never built — found-key/border/dads-phone/funeral end on "+ עקבו" only. Build it into engine/common_ep.js as a mandatory end card before "+ עקבו".
+  - 6 of 11 were "בעיר שלנו" — rotation broken. Max 2 "בעיר שלנו/בעולם הזה" per week; the rest POV thriller / crime / rapid dilemma.
+  - Series finale (shelter, 61s) got 2 comments — a finale with no real choice kills comments. Every video needs a real 1/2 stake.
+  - Followers ~1K, flat since 12-06.
+
 ## Variety — Ashri wants NEW things, not the same video every day
 Rotate formats; never the same format two days in a row (check state/log.md). Keep the 1/2 vote ending in all of them.
 1. **"בעולם הזה…"** — one weird rule changes society (everyone gets their lifetime money at 18, lies show on your forehead, you can see how many days someone has left…).
