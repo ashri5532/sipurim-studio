@@ -86,6 +86,8 @@ Work in a copy of this repo. Episode folder: `episodes/<slug>/`.
     - `vidiq_social_account_list` → platformAccountIds. `vidiq_social_post_draft_create` with destinations TIKTOK (privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true — Ashri's standing choices) and YOUTUBE (title ≤100 chars ending `#shorts`, description with "סיפור בדיוני", privacyStatus public, tags). Then `vidiq_social_post_publish` with the revision, then `vidiq_social_post_status` until done. Send Ashri both links + the first comment to pin from his phone ("1 או 2? הרוב קובע את פרק 2 👀").
     - Update `state/series.json` and append to `state/log.md`, commit, push.
 
+**YouTube for stories (2026-12-30):** the only vidIQ-connected YouTube is the Green Tag channel @tagyarok — never post stories there. Stories go to TikTok only until @sipurimshelachim is connected in vidIQ. Reading TikTok comments costs 5 credits/call; there is no TikTok reply tool.
+
 ## Caption formula
 TikTok: `<hook sentence> 💰 1 = …, 2 = …. הרוב בתגובות קובע את פרק X 👇 #סיפור #בעולםהזה #ישראל #פרקX #fyp #storytime`
 YouTube title: `<hook> <emoji> מה אתה עושה? #shorts`

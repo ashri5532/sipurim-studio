@@ -243,6 +243,36 @@
    "youtube": "https://www.youtube.com/watch?v=7tlfCTvMEi8",
    "tiktok": "scheduled via vidIQ 20:00 IST (postId 3b9442ec-70be-48d8-913c-9f75019612a0)",
    "ai_label": true
+  },
+  {
+   "slug": "price-freeze",
+   "title": "בעולם הזה מקפיאים מחיר אחד",
+   "format": "בעולם הזה (1)",
+   "theme": "January 2027 price hikes (utilities/fuel/transit)",
+   "posted": "2026-12-30T17:30+02:00",
+   "tiktok": "scheduled via vidIQ postId b75cce26-524b-4411-95d1-5375008b386a",
+   "vote": {
+    "1": "שכר דירה",
+    "2": "סל הקניות בסופר"
+   },
+   "tag_beat": true,
+   "ai_label": true,
+   "length_s": 55.8
+  },
+  {
+   "slug": "nye-party",
+   "title": "מסיבת סילבסטר – 3 החלטות",
+   "format": "מה היית עושה? rapid dilemma (5)",
+   "theme": "New Year's Eve tomorrow + cost of living",
+   "posted": "2026-12-30T20:00+02:00",
+   "tiktok": "scheduled via vidIQ postId f6ed472a-fce1-4c9a-bc70-8b091b966f49",
+   "vote": {
+    "1": "מלווה בלי לשאול",
+    "2": "קודם שיגיד למה"
+   },
+   "tag_beat": true,
+   "ai_label": true,
+   "length_s": 55.1
   }
  ]
 }
