@@ -1,2 +1,4 @@
 episodes/*/frames/
 *.tmp.mp4
+episodes/*/final.mp4
+episodes/*/sfx.wav
