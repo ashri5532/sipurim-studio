@@ -1,10 +1,10 @@
 # סיפורים של אחים — production playbook
 
-The automated "producer" reads this file at the start of every run. Owner: Ashri (Hebrew speaker, wants blunt answers, approves every post).
+The automated "producer" reads this file at the start of every run. Owner: Ashri (Hebrew speaker, wants blunt answers). The daily team is described in TEAM.md.
 Channel: TikTok **@sipurim.shel.achim** ("סיפורים של אחים 🔑"), YouTube **@sipurimshelachim** (same name).
 
 ## Hard rules
-1. **Nothing is published without Ashri's explicit approval in the current run** ("מאשר", "תעלה", "יאלה" about THIS video). The request that started the run is not approval.
+1. **Auto-publish (Ashri, 2026-12-30):** finished videos that pass QA are published by the team without asking. Ashri approves ONLY paid promotion (any money). Send him each posted video + link after posting.
 2. Fiction only, always tagged `#סיפור`; YouTube description says "סיפור בדיוני". No real people, no fake news, no fake scarcity.
 3. No gambling / Polymarket / betting / bot promotion of any kind on this channel. The audience includes minors.
 4. No real-money actions, no passwords, never delete anything on the channels.
@@ -79,11 +79,11 @@ Work in a copy of this repo. Episode folder: `episodes/<slug>/`.
 7. **SFX:** `episodes/<slug>/sfx.json` (video time = VO time + 0.3), then `python3 tools/sfx.py episodes/<slug>/sfx.json`. Whoosh ~0.1s before every scene change; coin/ding/boom on money moments.
 8. **Preview first:** `bash tools/preview.sh <slug> 1 8 20 35 45 55` and LOOK at `preview.jpg` (Hebrew order, text clipped, overlaps, empty frames). Fix, re-preview.
 9. **Build:** `bash tools/build.sh <slug> <END+0.3> soft|noir` → `episodes/<slug>/final.mp4` (<10MB, 0 black segments expected).
-10. **Send to Ashri** with `SendUserFile` + `SendUserMessage`: the video, the caption, recommended time (13:00 or 20:00 Israel). Ask "מאשר?". Then WAIT for his reply in this session. Apply requested fixes and resend.
-11. **Publish on approval:**
+10. **QA:** a separate reviewer agent that did not write the episode checks preview + final.mp4 (Hebrew order, clipped text, hook in frame 1, 1/2 vote, tag beat, length 45–65s). Fix what it flags.
+11. **Publish (no approval needed, see rule 1):**
     - Commit `final.mp4` to `media/<date>-<slug>.mp4` in this repo and push (public repo → raw URL `https://raw.githubusercontent.com/<owner>/sipurim-studio/main/media/<file>`).
     - `vidiq_video_upload` with that URL → uploadId.
-    - `vidiq_social_account_list` → platformAccountIds. `vidiq_social_post_draft_create` with destinations TIKTOK (privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true — Ashri's standing choices) and YOUTUBE (title ≤100 chars ending `#shorts`, description with "סיפור בדיוני", privacyStatus public, tags). Show the draft summary, then `vidiq_social_post_publish` with the revision, then `vidiq_social_post_status` until done. Send Ashri both links + the first comment to pin from his phone ("1 או 2? הרוב קובע את פרק 2 👀").
+    - `vidiq_social_account_list` → platformAccountIds. `vidiq_social_post_draft_create` with destinations TIKTOK (privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true — Ashri's standing choices) and YOUTUBE (title ≤100 chars ending `#shorts`, description with "סיפור בדיוני", privacyStatus public, tags). Then `vidiq_social_post_publish` with the revision, then `vidiq_social_post_status` until done. Send Ashri both links + the first comment to pin from his phone ("1 או 2? הרוב קובע את פרק 2 👀").
     - Update `state/series.json` and append to `state/log.md`, commit, push.
 
 ## Caption formula
