@@ -133,6 +133,29 @@
      }
     }
    ]
+  },
+  {
+   "slug": "nye-storm-msg",
+   "title": "קיבלת הודעה מהמספר שלך",
+   "episode": 1,
+   "next": "episode 2 only as cheap test unless ep1 beats 20K; opens with 'X% מכם בחרתם…'",
+   "episodes": [
+    {
+     "episode": 1,
+     "posted": "2026-12-31T20:00+02:00",
+     "tiktok": "scheduled via vidIQ postId 9bf68a0d-b8c1-498d-9e02-f67b1304907e",
+     "vote": {
+      "1": "עוצר בתחנת הדלק המוארת",
+      "2": "ממשיך לנסוע בחושך"
+     },
+     "result": null,
+     "format": "POV thriller (6)",
+     "theme": "NYE storm forecast",
+     "tag_beat": true,
+     "ai_label": true,
+     "length_s": 56.2
+    }
+   ]
   }
  ],
  "promised": [
@@ -273,6 +296,21 @@
    "tag_beat": true,
    "ai_label": true,
    "length_s": 55.1
+  },
+  {
+   "slug": "diapers-cop",
+   "title": "השוטר תפס אותו עם שקית חיתולים",
+   "format": "street/police drama (3)",
+   "theme": "Jan price hikes / cost of living, NYE",
+   "posted": "2026-12-31T13:00+02:00",
+   "tiktok": "scheduled via vidIQ postId 2cbb0211-0518-4dcd-8e99-9d6f54009984",
+   "vote": {
+    "1": "פותח לו תיק, החוק הוא החוק",
+    "2": "מעמת את המנהל ומוותר על התיק"
+   },
+   "tag_beat": true,
+   "ai_label": true,
+   "length_s": 58.2
   }
  ]
 }
