@@ -166,7 +166,7 @@
     {
      "episode": 1,
      "posted": "2027-01-01T20:00+02:00",
-     "tiktok": "scheduled via vidIQ postId 9a89c724-7725-4e36-a58f-5541682b0f0f",
+     "tiktok": "https://www.tiktok.com/@tagyarok/video/7725901562471632148",
      "vote": {
       "1": "ממשיך עד יום 365",
       "2": "עוצר עכשיו ונשאר כמו שאני"
@@ -177,6 +177,29 @@
      "tag_beat": true,
      "ai_label": true,
      "length_s": 59.9
+    }
+   ]
+  },
+  {
+   "slug": "train-notes",
+   "title": "הפתקים ברכבת",
+   "episode": 1,
+   "next": "episode 2 only as cheap test unless ep1 beats 20K; opens with 'X% מכם בחרתם…'",
+   "episodes": [
+    {
+     "episode": 1,
+     "posted": "2027-01-02T20:00+02:00",
+     "tiktok": "scheduled via vidIQ postId a3038a68-dd9b-48eb-b464-2fb5d26684a9",
+     "vote": {
+      "1": "עולה לקרון 4 בכל זאת",
+      "2": "יורד בתחנה שלה ועוקב אחריה"
+     },
+     "result": null,
+     "format": "POV thriller (6)",
+     "theme": "'her side' train-stranger outlier (1.8M, 525x) + rainy winter commute",
+     "tag_beat": true,
+     "ai_label": true,
+     "length_s": 61.1
     }
    ]
   }
@@ -341,7 +364,7 @@
    "format": "בעולם הזה (1)",
    "theme": "Jan 1 2027 electricity/water/fuel price rises",
    "posted": "2027-01-01T13:00+02:00",
-   "tiktok": "scheduled via vidIQ postId 47a99cf9-da2e-40ec-b862-61df646f2f39",
+   "tiktok": "https://www.tiktok.com/@tagyarok/video/7725792289053936914",
    "vote": {
     "1": "נותן את 10 השעות לילדים של השכנים",
     "2": "שומר אותן למשפחה שלך"
@@ -349,6 +372,21 @@
    "tag_beat": true,
    "ai_label": true,
    "length_s": 61.4
+  },
+  {
+   "slug": "honest-2027",
+   "title": "המחירים עלו — כמה אתה באמת ישר",
+   "format": "מה היית עושה? rapid dilemma (5)",
+   "theme": "2027 price wave (+₪2,500/yr per family)",
+   "posted": "2027-01-02T13:00+02:00",
+   "tiktok": "scheduled via vidIQ postId 75907dd2-8b8f-4506-baae-2586cc9e45a6",
+   "vote": {
+    "1": "אומר את האמת מול כולם",
+    "2": "שומר את זה לעצמך לנצח"
+   },
+   "tag_beat": true,
+   "ai_label": true,
+   "length_s": 58.3
   }
  ]
 }
